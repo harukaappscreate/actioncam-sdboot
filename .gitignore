@@ -1,0 +1,32 @@
+# Build & generated artifacts
+out/
+backup/
+*.o
+*.elf
+*.bin
+*.pmml
+*.s3m
+*.S3M
+*.mid
+*.MID
+*.midi
+*.wad
+*.WAD
+*.ppm
+*.png
+DestBin*
+
+# Cross-compiler toolchain & downloads
+toolchain/src/
+toolchain/or1kle/
+
+# Camera firmware / memory dumps
+*spi_flash*
+*ram_*.bin
+*sram_*.bin
+*boot_rom*.bin
+*sdk_table*.bin
+
+# OS / Editor
+.DS_Store
+*.swp
