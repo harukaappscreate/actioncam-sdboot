@@ -60,7 +60,7 @@
 │   ├── launcher.c               # /APPS/*.BIN 一覧ランチャー（生バイナリ ＆ 'AXAP' 再配置両対応）
 │   └── pack_launcher.py         # スタブ + launcher_main.bin を APP.BIN (6,916 B) へ結合
 ├── apps/
-│   ├── fd3d/                    # 完全 MIT 2.5D BSP WAD エンジン (FD3D.BIN + host_preview)
+│   ├── fd3d/                    # MIT の 2.5D BSP WAD エンジン (FD3D.BIN + host_preview)
 │   ├── sysinfo/                 # ハードウェア診断 ＆ 12ch ADC モニタ (SYSINFO.BIN)
 │   └── mml/                     # 単体 Pyxel MML シンセ ＋ MIT オリジナル 2 曲 (MML.BIN)
 ├── host/
@@ -168,6 +168,7 @@ FAT32 microSD へ以下を配置して USB を抜き、電源ボタンを 1 回�
 ## 注意事項・免責
 
 - **非公式プロジェクトです。** Buildwin 社およびカメラの販売元・製造元とは一切関係ありません。
+- **Pyxel の公式のものではありません。** Pyxel（kitao/pyxel）や、その作者とは関係のない個人のプロジェクトです。
 - **無保証（自己責任）です。** Step 2 はカメラの SPI Flash を書き換えます。電源断や手順の食い違いで起動しなくなることがあり、その場合は外部の SPI ライターなどでの復旧が必要になることがあります。
 - 確かめたのは 1 台（`D600D_25B_V1`、SDK テーブル SHA-256 `8534c6ef...`）だけです。まずは RAM だけで動く Step 1 で試すのが安全です。
 - カメラのファーム、Flash のバックアップ、`DestBin.bin`、WAD、曲のファイルは同梱していません（`.gitignore` で除外）。

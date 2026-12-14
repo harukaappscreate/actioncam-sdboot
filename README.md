@@ -169,6 +169,7 @@ Copy your original untouched `backup/spi_flash_backup.bin` to the microSD root a
 ## Safety Notice
 
 - **Unofficial project.** Not affiliated with or endorsed by Buildwin or any camera vendor/retailer.
+- **Not an official Pyxel project.** Not affiliated with Pyxel (kitao/pyxel) or its author.
 - **No warranty, use at your own risk.** Step 2 rewrites the camera's SPI Flash. A power loss or a mismatch can leave the camera unbootable; recovery may need an external SPI programmer.
 - Tested on a single camera (`D600D_25B_V1`, SDK table SHA-256 `8534c6ef...`). Step 1 runs only in RAM and is the safe way to try things first.
 - Camera firmware, flash backups, `DestBin.bin`, WAD files and music files are not included (excluded by `.gitignore`).
